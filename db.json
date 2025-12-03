@@ -1,0 +1,28 @@
+{
+  "vehiculos": [
+    {
+      "id": "73e0",
+      "descripcion": "Moto 150cc FZ",
+      "marca": "Yamaha",
+      "modelo": "2020",
+      "placa": "GHL20P",
+      "anotaciones": "Conduccion temeraria"
+    },
+    {
+      "id": "KJLO",
+      "descripcion": "Aquí va la descripcion",
+      "marca": "Cheverolet",
+      "modelo": "2025",
+      "placa": "KJL20D",
+      "anotaciones": "Aquí van las anotaciones"
+    },
+    {
+      "id": "JKLAP",
+      "descripcion": "Vehiculo blanco",
+      "marca": "Cheverolet",
+      "modelo": "2025",
+      "placa": "LASP2",
+      "anotaciones": "Vehiculo sin retrovisores"
+    }
+  ]
+}
